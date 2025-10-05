@@ -1,0 +1,12 @@
+* text=auto
+
+# Ensure C# and XAML are treated as text
+*.cs text
+*.axaml text
+*.xaml text
+*.csproj text
+
+# Enforce LF for shell and md files
+*.sh text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

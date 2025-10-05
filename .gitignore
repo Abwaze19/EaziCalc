@@ -1,0 +1,38 @@
+# Build outputs
+bin/
+obj/
+
+# Avalonia designer cache
+**/avalonia/.compiled/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE settings
+.vs/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Publish and packaging
+publish/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+
+# Test artifacts
+TestResults/
+coverage/
